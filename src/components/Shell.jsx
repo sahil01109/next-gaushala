@@ -17,6 +17,7 @@ export default function Shell({ children }) {
   return (
     <>
       <Header sidebarOpen={sidebarOpen} toggleSidebar={toggleSidebar} closeSidebar={closeSidebar} />
+     
       <main>{children}</main>
       <Footer toggleSidebar={toggleSidebar} />
     </>

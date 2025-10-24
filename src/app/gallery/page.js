@@ -1,7 +1,9 @@
+import GalleryGrid from '../../components/GalleryGrid'
+
 export default function GalleryPage() {
   return (
-    <main>
-      <h1>Gallery</h1>
+    <main id="main">
+      <GalleryGrid />
     </main>
   )
 }

@@ -2,6 +2,7 @@ import "./globals.css";
 
 import { Cinzel, Poppins } from "next/font/google";
 import Shell from "../components/Shell";
+import Script from 'next/script'
 import "@/assets/vendor/bootstrap/css/bootstrap.min.css";
 // ✅ Import Google Fonts via next/font/google
 const cinzel = Cinzel({
@@ -31,6 +32,8 @@ export default function RootLayout({ children }) {
         }}
       >
         <Shell>{children}</Shell>
+        {/* Load Bootstrap JS bundle for data-bs behavior (Carousel, Collapse, etc.) */}
+        <Script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" strategy="afterInteractive" />
       </body>
     </html>
   );

@@ -54,18 +54,19 @@ export default function Footer({ toggleSidebar = () => {} }) {
 
 
   <nav className="mobile-bottom-nav">
-    <a href="index.html" className="nav-item">
+    <Link href="/" className="nav-item">
       <i className="bi bi-house-door"></i>
       <span>Home</span>
-    </a>
-    <a href="donations.html" className="nav-item donate-btn">
+    </Link>
+    <Link href="donations.html" className="nav-item donate-btn">
       <span className="donate-icon"><i className="bi bi-cash-coin"></i></span>
       <span>Donate</span>
-    </a>
-<a href="#" className="nav-item" onClick={(e) => { e.preventDefault(); toggleSidebar(); }}>
+    </Link>
+  
+<Link href="#" className="nav-item" onClick={(e) => { e.preventDefault(); toggleSidebar(); }}>
   <i className="bi bi-list"></i>
   <span>Menu</span>
-</a>
+</Link>
    
   </nav>
     </>

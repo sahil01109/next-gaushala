@@ -49,9 +49,9 @@ export default function Header({ sidebarOpen = false, toggleSidebar, closeSideba
     </div>
 
     <ul>
-      <li className="dropdown"><Link href="index.html">Home</Link></li>
+      <li className="dropdown"> <i className="bi bi-basket"></i><Link href="/organic-products">Organic Products</Link></li>
 
-      <li className="dropdown"><Link href="contact.html">Contact Us</Link></li>
+      <li className="dropdown">  <i className="bi bi-telephone"></i><Link href="/contact">Contact Us</Link></li>
 
       
 
@@ -68,7 +68,7 @@ export default function Header({ sidebarOpen = false, toggleSidebar, closeSideba
 
      
 
-      <li className="dropdown"><Link href="/gallery">Gallery</Link></li>
+      <li className="dropdown">  <i className="bi bi-images"></i><Link href="/gallery">Gallery</Link></li>
     </ul>
   </div>
   <div className={`overlay ${sidebarOpen ? "show" : ""}`} id="overlay" onClick={closeSidebar}></div>
