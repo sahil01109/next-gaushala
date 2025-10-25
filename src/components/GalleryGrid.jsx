@@ -53,17 +53,22 @@ export default function GalleryGrid({ images = null }) {
   }
 
   return (
-    <section id="gallery" className="gallery">
-      <div className="container">
-        <div className="row">
-          <div className="col-lg-12">
-            <ul id="gallery-flters">
-              <li data-filter="*" className="filter-active">All</li>
-            </ul>
+    <section id="gallery" className="gallery py-2">
+      <section className="breadcrumbs">
+        <div className="container">
+          <div className="d-flex justify-content-between align-items-center">
+            <h2>Gallery</h2>
+            <ol>
+              <li><a href="/">Home</a></li>
+              <li>Gallery</li>
+            </ol>
           </div>
         </div>
+      </section>
+      <div className="container">
+       
 
-        <div className="row gallery-container">
+        <div className="row gallery-container py-3">
           {defaultImages.map((src, i) => (
             <div key={src} className="col-lg-4 col-md-6 gallery-item">
               <div className="gallery-wrap">

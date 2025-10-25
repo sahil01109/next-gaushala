@@ -1,8 +1,9 @@
+import DonationSection from '@/components/DonationSection';
+
 export default function DonationsPage() {
   return (
-    <main>
-      <h1>Donations</h1>
-      <p>Support our work.</p>
+ <main>
+      <DonationSection/>
     </main>
   )
 }

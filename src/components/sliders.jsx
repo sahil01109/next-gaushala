@@ -1,4 +1,5 @@
 "use client"
+import Link from 'next/link'
 import React, { useEffect, useRef } from 'react'
 
 function Sliders() {
@@ -86,7 +87,7 @@ function Sliders() {
             <h2 className="fw-bold display-5">Rescuing & Caring for Gauvansh</h2>
             <p className="lead">
               We rescue and shelter cows in need with proper food, care, and medical support.</p>
-            <a href="#" className="btn btn-warning btn-lg">Help Now →</a>
+            <Link href="/donations" className="btn btn-warning btn-lg">Help Now →</Link>
           </div>
         </div>
 
@@ -97,7 +98,7 @@ function Sliders() {
             <p className="lead">
               All stray cows and bulls are sheltered and fed with green fodder, husk, and more to ensure their happiness.
             </p>
-            <a href="#" className="btn btn-warning btn-lg">Donate Fodder →</a>
+            <Link href="/donations" className="btn btn-warning btn-lg">Donate Fodder →</Link>
           </div>
         </div>
 
@@ -107,7 +108,7 @@ function Sliders() {
             <h2 className="fw-bold display-5">Feeding & Healing</h2>
             <p className="lead"/>
             <p>We provide healthy food and medical attention to each rescued cow with compassion.</p>
-            <a href="#" className="btn btn-warning btn-lg">See More →</a>
+            <Link href="/donations" className="btn btn-warning btn-lg">See More →</Link>
           </div>
         </div>
         <div className="carousel-item">
@@ -116,7 +117,7 @@ function Sliders() {
             <h2 className="fw-bold display-5">Join as a Volunteer</h2>
             <p className="lead"/>
             <p>Be a part of our cow protection mission by giving your time and love.</p>
-            <a href="#" className="btn btn-warning btn-lg">Join us →</a>
+            <Link href="/volunteer" className="btn btn-warning btn-lg">Join us →</Link>
           </div>
         </div>
       </div>

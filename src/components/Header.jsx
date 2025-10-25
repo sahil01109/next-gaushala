@@ -49,6 +49,8 @@ export default function Header({ sidebarOpen = false, toggleSidebar, closeSideba
     </div>
 
     <ul>
+      <li className="dropdown"> <i className="bi bi-house-door"></i><Link href="/">Home</Link></li>
+
       <li className="dropdown"> <i className="bi bi-basket"></i><Link href="/organic-products">Organic Products</Link></li>
 
       <li className="dropdown">  <i className="bi bi-telephone"></i><Link href="/contact">Contact Us</Link></li>

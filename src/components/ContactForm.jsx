@@ -1,6 +1,17 @@
 export default function ContactForm() {
   return (
   <>
+   <section className="breadcrumbs my-3">
+        <div className="container">
+          <div className="d-flex justify-content-between align-items-center">
+            <h2>Contact Us</h2>
+            <ol>
+              <li><a href="/">Home</a></li>
+              <li>Contact us</li>
+            </ol>
+          </div>
+        </div>
+      </section>
     <section className="contact-heading-section py-5">
     <div className="container">
       <h1 className="contact-main-heading">Get in Touch </h1>
@@ -45,20 +56,20 @@ export default function ContactForm() {
           <form action="forms/contact.php" method="post" role="form" className="php-email-form">
             <div className="row">
               <div className="form-group col-md-6">
-                <label htmlfor="name">Your Name</label>
+                <label htmlFor="name">Your Name</label>
                 <input type="text" name="name" className="form-control" id="name" placeholder="Your Name" required/>
               </div>
               <div className="form-group col-md-6">
-                <label htmlfor="email">Your Email</label>
+                <label htmlFor="email">Your Email</label>
                 <input type="email" className="form-control" name="email" id="email" placeholder="Your Email" required/>
               </div>
             </div>
             <div className="form-group mt-3">
-              <label htmlfor="subject">Subject</label>
+              <label htmlFor="subject">Subject</label>
               <input type="text" className="form-control" name="subject" id="subject" placeholder="Subject" required/>
             </div>
             <div className="form-group mt-3">
-              <label htmlfor="message">Message</label>
+              <label htmlFor="message">Message</label>
               <textarea className="form-control" name="message" rows="10" placeholder="Your Message" required></textarea>
             </div>
             <div className="my-3">

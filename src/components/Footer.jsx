@@ -9,19 +9,19 @@ export default function Footer({ toggleSidebar = () => {} }) {
     <div>
       <h4>Quick Links</h4>
       <ul>
-        <li><Link href="#">Home</Link></li>
-        <li><Link href="#">About</Link></li>
-        <li><Link href="#">Gallery</Link></li>
-        <li><Link href="#">Contact</Link></li>
+        <li><Link href="/">Home</Link></li>
+        <li><Link href="/">About</Link></li>
+        <li><Link href="/gallery">Gallery</Link></li>
+        <li><Link href="/contact">Contact</Link></li>
       </ul>
     </div>
     <div className="footer-links">
       <h4>Our Services</h4>
       <ul>
-        <li><i className="bx bx-chevron-right"></i> <a href="havandhoop.html">Havan Dhoop</a></li>
-        <li><i className="bx bx-chevron-right"></i> <a href="panchgavya.html">Panch Gavya</a></li>
-        <li><i className="bx bx-chevron-right"></i> <a href="fertilizer.html">Fertilizer</a></li>
-        <li><i className="bx bx-chevron-right"></i> <a href="veg.html">Organic Vegitables</a></li>
+        <li><i className="bx bx-chevron-right"></i> <a href="/organic-products">Havan Dhoop</a></li>
+        <li><i className="bx bx-chevron-right"></i> <a href="/organic-products">Panch Gavya</a></li>
+        <li><i className="bx bx-chevron-right"></i> <a href="/organic-products">Fertilizer</a></li>
+        <li><i className="bx bx-chevron-right"></i> <a href="/organic-products">Organic Vegitables</a></li>
       </ul>
     </div>
     <div>
@@ -58,7 +58,7 @@ export default function Footer({ toggleSidebar = () => {} }) {
       <i className="bi bi-house-door"></i>
       <span>Home</span>
     </Link>
-    <Link href="donations.html" className="nav-item donate-btn">
+    <Link href="/donations" className="nav-item donate-btn">
       <span className="donate-icon"><i className="bi bi-cash-coin"></i></span>
       <span>Donate</span>
     </Link>

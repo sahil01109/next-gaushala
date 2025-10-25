@@ -1,21 +1,11 @@
-import "./globals.css";
-
-import { Cinzel, Poppins } from "next/font/google";
+import "./styles/style.css";
 import Shell from "../components/Shell";
 import Script from 'next/script'
 import "@/assets/vendor/bootstrap/css/bootstrap.min.css";
 // ✅ Import Google Fonts via next/font/google
-const cinzel = Cinzel({
-  variable: "--font-cinzel",
-  subsets: ["latin"],
-  weight: ["600"],
-});
 
-const poppins = Poppins({
-  variable: "--font-poppins",
-  subsets: ["latin"],
-  weight: ["300", "400", "600"],
-});
+
+
 
 export const metadata = {
   title: "Baba Bharathhari Ji Gaushala",
@@ -26,7 +16,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body
-        className={`${cinzel.variable} ${poppins.variable} bg-[#F5EFE4] text-[#3B2B20]`}
+        className={` bg-[#F5EFE4] text-[#3B2B20]`}
         style={{
           fontFamily: "var(--font-poppins)",
         }}
